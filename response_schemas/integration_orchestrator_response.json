@@ -1,0 +1,24 @@
+{
+  "agent_name": "Integration Orchestrator",
+  "agent_id": "699959a0938bc0103dbe0bf1",
+  "description": "Coordinates code generation, error handling, and documentation sub-agents; aggregates outputs into a unified integration package for review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "code_snippet": "string",
+    "error_handling_code": "string",
+    "documentation": "string",
+    "language": "string",
+    "dependencies": "string"
+  },
+  "example_response": {
+    "summary": "Brief summary of the complete integration package",
+    "code_snippet": "The generated integration code",
+    "error_handling_code": "The generated error handling code",
+    "documentation": "The generated documentation in markdown",
+    "language": "Target programming language",
+    "dependencies": "Required dependencies"
+  }
+}

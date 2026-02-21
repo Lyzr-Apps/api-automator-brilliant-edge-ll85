@@ -1,0 +1,28 @@
+{
+  "agent_name": "Delivery Agent",
+  "agent_id": "699959c1db37e68c87a52d6a",
+  "description": "Commits generated code and documentation to a specified GitHub repository and posts an integration summary to Microsoft Teams",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "github_status": "string",
+    "github_issue_url": "string",
+    "teams_status": "string",
+    "delivery_summary": "string"
+  },
+  "example_response": {
+    "github_status": "Status of GitHub delivery",
+    "github_issue_url": "URL of the created GitHub issue",
+    "teams_status": "Status of Teams notification",
+    "delivery_summary": "Overall delivery summary"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

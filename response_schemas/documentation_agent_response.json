@@ -1,0 +1,20 @@
+{
+  "agent_name": "Documentation Agent",
+  "agent_id": "699959917929f75fa2684eae",
+  "description": "Generates structured API integration documentation including usage examples, parameter descriptions, and setup instructions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "documentation": "string",
+    "summary": "string",
+    "setup_steps": "string",
+    "api_parameters": "string"
+  },
+  "example_response": {
+    "documentation": "Complete markdown documentation",
+    "summary": "One-paragraph summary of the integration",
+    "setup_steps": "Numbered list of setup steps",
+    "api_parameters": "Formatted parameter descriptions"
+  }
+}

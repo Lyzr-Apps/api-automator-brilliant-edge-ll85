@@ -1,0 +1,20 @@
+{
+  "agent_name": "Error Handler Agent",
+  "agent_id": "699959902443fd6bb156f631",
+  "description": "Produces error-handling patterns, retry logic, and fallback strategies for the specified API integration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "error_handling_code": "string",
+    "retry_strategy": "string",
+    "error_codes_handled": "string",
+    "fallback_strategy": "string"
+  },
+  "example_response": {
+    "error_handling_code": "Complete error handling code with retry logic",
+    "retry_strategy": "Description of the retry strategy implemented",
+    "error_codes_handled": "Comma-separated list of HTTP error codes handled",
+    "fallback_strategy": "Description of the fallback strategy"
+  }
+}

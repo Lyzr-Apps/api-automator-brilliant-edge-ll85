@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "integration_orchestrator": "699959a0938bc0103dbe0bf1",
+    "code_generator": "69995990db37e68c87a52d64",
+    "error_handler": "699959902443fd6bb156f631",
+    "documentation": "699959917929f75fa2684eae",
+    "delivery": "699959c1db37e68c87a52d6a"
+  }
+}

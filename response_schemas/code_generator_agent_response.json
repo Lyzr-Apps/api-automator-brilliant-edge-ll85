@@ -1,0 +1,20 @@
+{
+  "agent_name": "Code Generator Agent",
+  "agent_id": "69995990db37e68c87a52d64",
+  "description": "Generates integration code snippets based on API specs, supporting multiple languages and auth methods",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "code_snippet": "string",
+    "language": "string",
+    "dependencies": "string",
+    "description": "string"
+  },
+  "example_response": {
+    "code_snippet": "The complete integration code snippet",
+    "language": "The programming language used",
+    "dependencies": "Required dependencies/packages as comma-separated list",
+    "description": "Brief description of the generated code"
+  }
+}
